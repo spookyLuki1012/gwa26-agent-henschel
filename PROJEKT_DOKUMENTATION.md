@@ -1,7 +1,7 @@
 # 📖 Projektdokumentation: Social-Media-Agent für Dr. Martens
 **Projekt:** Semesterprojekt im Kurs GenAI & Web Analytics (gwa26)  
 **Autor:** Lukas Henschel  
-**Stand:** 11. November 2026 (Wird bei jedem Projektschritt automatisch aktualisiert)  
+**Stand:** 2. Dezember 2026 (Wird bei jedem Projektschritt automatisch aktualisiert)  
 **Repository:** [github.com/spookyLuki1012/gwa26-agent-henschel](https://github.com/spookyLuki1012/gwa26-agent-henschel)
 
 ---
@@ -51,7 +51,8 @@ gwa26-agent-henschel/
 │   ├── ziele.md             # Konkrete quantitative Zielsetzung & Maßnahmen
 │   └── zielgruppe.md        # Detailliertes Buyer-Persona-Profil (Maya)
 └── ergebnisse/              # Ausgabeordner für alle vom Agenten erstellten Inhalte
-    └── .gitkeep             # Hält den Ordner in Git aktiv, bis Ergebnisse generiert werden
+    ├── .gitkeep             # Hält den Ordner in Git aktiv
+    └── 2026-12-02-instagram-karussell-1460.md # Erster generierter Instagram-Karussell-Beitrag (1460 Boot & Pflege)
 ```
 
 ### Warum die Wissensbasis aufgeteilt ist:
@@ -85,14 +86,18 @@ In `AGENTS.md` sind die unverhandelbaren Leitplanken für das KI-Modell veranker
   * Schneller Paketmanager **`uv`** (v0.13.7) integriert.
   * Web-Frontend-Framework **`streamlit`** (v1.50.0) einsatzbereit installiert.
 
+### Phase 2: Erster Content-Output des Agenten (Gestartet ✅)
+* **Erster Instagram-Post erstellt:** Am 02.12.2026 wurde der erste markenkonforme Karussell-Beitrag (`ergebnisse/2026-12-02-instagram-karussell-1460.md`) für den 1460 Boot, Wonder Balsam und die vegane Alternative Felix Rub Off generiert.
+* **Regelkonformität geprüft:** Strikt faktenbasiert auf `kontext/`, alle zusätzlichen visuellen Ideen und Hashtags mit `Annahme:` gekennzeichnet, EUR-Beträge mit Komma formatiert (`199,00 EUR`) und auf die AARRR-Stufe *Acquisition* (Profilaufrufe & neue Follower) ausgerichtet.
+
 ---
 
 ## 6. Ausblick & Roadmap (Nächste Semester-Schritte)
 
 ```
-[Phase 1: Fundament] ✅  -->  [Phase 2: Content-Agent] ⏳  -->  [Phase 3: Web-App & Frontend] ⏳
- • Kontext & Regeln            • Erster Prompt-Lauf            • Google ADK Anbindung
- • Git & GitHub Setup          • 3 Posts in ergebnisse/        • Streamlit UI mit React-Power
+[Phase 1: Fundament] ✅  -->  [Phase 2: Content-Agent] 🔄  -->  [Phase 3: Web-App & Frontend] ⏳
+ • Kontext & Regeln            • Erster Post in ergebnisse/    • Google ADK Anbindung
+ • Git & GitHub Setup          • Weitere Wochen-Posts          • Streamlit UI mit React-Power
  • Tech-Stack (uv, venv)       • Qualitätsprüfung              • Live-Deployment
 ```
 
